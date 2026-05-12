@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "743316366162",
+    "project_id": "darseslatgich",
+    "storage_bucket": "darseslatgich.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:743316366162:android:d4ede52252b4336690108b",
+        "android_client_info": {
+          "package_name": "com.darseslatgich"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpAJvCcA0VON6bnH0f9Oe2k72wAQsAQJg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
